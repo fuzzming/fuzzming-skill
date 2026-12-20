@@ -1,6 +1,6 @@
 # Installing the FuzzMing build with agent mode
 
-Agent mode (`--model agent/<anything>`, no API key) is a change to FuzzMing that adds a file-handoff LLM client. Until it is released on crates.io, install from the branch that contains it:
+Agent mode (`fuzzming run --agent`, no model or API key) is a change to FuzzMing that adds a file-handoff LLM client. Until it is released on crates.io, install from the branch that contains it:
 
 ```bash
 git clone https://github.com/fuzzming/fuzzming && cd fuzzming
